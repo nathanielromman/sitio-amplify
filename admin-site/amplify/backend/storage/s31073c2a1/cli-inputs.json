@@ -1,0 +1,12 @@
+{
+  "resourceName": "s31073c2a1",
+  "policyUUID": "1073c2a1",
+  "bucketName": "publicsite8b46a0002041418a806d7116d3f41475",
+  "storageAccess": "auth",
+  "guestAccess": [],
+  "authAccess": [
+    "CREATE_AND_UPDATE"
+  ],
+  "triggerFunction": "NONE",
+  "groupAccess": {}
+}

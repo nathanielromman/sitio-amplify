@@ -1,0 +1,24 @@
+body {
+  background-color: #181824;
+  color: #f8f9fa;
+}
+
+.sidebar {
+  min-height: 100vh;
+  background-color: #111827;
+}
+
+.sidebar .nav-link {
+  color: #9ca3af;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  color: #ffffff;
+  background-color: #2563eb;
+}
+
+.topbar {
+  background-color: #111827;
+  border-bottom: 1px solid #1f2937;
+}
